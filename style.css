@@ -1,0 +1,67 @@
+body{
+    background:#071B34;
+    color:white;
+    font-family:Arial;
+}
+
+nav{
+    padding:20px;
+}
+
+a{
+    color:white;
+    text-decoration:none;
+    margin-right:20px;
+}.hero {
+    text-align: center;
+    margin-top: 80px;
+}.card{
+    background:white;
+    color:black;
+    margin:40px;
+    padding:25px;
+    border-radius:15px;
+}
+
+.card button{
+    background:#FFD700;
+    color:black;
+}.cards{
+    margin-top:50px;
+}
+
+.card{
+    background:white;
+    color:black;
+    margin:20px;
+    padding:20px;
+    border-radius:15px;
+}nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 30px;
+}
+
+nav h2{
+    color:#FFD700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:#FFD700;
+}.read-more {
+    background-color: #FCD116; /* ئەم کۆدە ڕەنگە زەردە درەوشاوەکەیە */
+    color: #000000;            /* ڕەنگی دەقی ناو دوگمەکە دەکاتە ڕەش */
+    padding: 4px 8px;          /* مەودای ناو دوگمەکە ڕێکدەخات */
+    font-weight: bold;         /* تۆخی نوسینەکە */
+    text-decoration: none;     /* هێڵی ژێر نوسینەکە لادەبات */
+    display: inline-block;     /* بۆ ئەوەی قەبارەی دوگمەکە ڕێک بێت */
+    margin-top: 15px;          /* مەودایەک لە نێوان نوسینی سەرەوە و دوگمەکە دروست دەکات */
+}
